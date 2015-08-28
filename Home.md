@@ -26,6 +26,8 @@ Also, please feel free to suggest new properties and commands, and/or submit the
 
 `field.darkenRed(x,y,amount)`, `field.darkenGreen(x,y,amount)`, `field.darkenBlue(x,y,amount)` - darken one color of x,y position
 
+`field.color(x,y,color,value)` - get or set `color` using "red", "green", "blue", or "alpha". Omit `value` to get.
+
 ****
 
 ##Examples
