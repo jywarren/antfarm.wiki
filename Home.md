@@ -18,6 +18,7 @@ Also, please feel free to suggest new properties and commands, and/or submit the
 
 `this.direction` - the direction the ant is going, out of 360 degrees. 
 
+`this.speed` - how far the ant travels, in pixels, each cycle. Be careful, they can escape if speeds are too high!
 
 ###Field
 
