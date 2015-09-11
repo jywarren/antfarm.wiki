@@ -6,6 +6,10 @@ Also, please feel free to suggest new properties and commands, and/or submit the
 
 ****
 
+See [these examples](https://github.com/jywarren/antfarm/wiki/Scripts)
+
+****
+
 ##Commands & Properties
 
 ###Ant
