@@ -24,7 +24,7 @@ See [these examples](https://github.com/jywarren/antfarm/wiki/Scripts)
 
 `this.speed` - how far the ant travels, in pixels, each cycle. Be careful, they can escape if speeds are too high!
 
-`this.grow(percent)` - set size (width and height) by given percent -- "100" being 100%
+`this.grow(pixels)` - increase or decrease size (width and height) by given pixels
 
 ###Field
 
