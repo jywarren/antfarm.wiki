@@ -1,4 +1,4 @@
-Welcome to the antfarm wiki!
+Welcome to the **Antfarm wiki**!
 
 There are lots of commands you can use to give the ants behaviors. Also please post interesting ones you've come up with in the Examples section below.
 
@@ -24,11 +24,13 @@ See [these examples](https://github.com/jywarren/antfarm/wiki/Scripts)
 
 `this.speed` - how far the ant travels, in pixels, each cycle. Be careful, they can escape if speeds are too high!
 
+`this.grow(percent)` - set size (width and height) by given percent -- "100" being 100%
+
 ###Field
 
 `field.red(x,y)`, `field.green(x,y)`, `field.blue(x,y)` - get color of given x,y position
 
-`field.darkenRed(x,y,amount)`, `field.darkenGreen(x,y,amount)`, `field.darkenBlue(x,y,amount)` - darken one color of x,y position
+`field.trailRed(x,y,amount)`, `field.trailGreen(x,y,amount)`, `field.trailBlue(x,y,amount)` - paint one color of x,y position, by `<amount>` (0-255)
 
 `field.color(x,y,color,value)` - get or set `color` using "red", "green", "blue", or "alpha". Omit `value` to get.
 
@@ -38,7 +40,7 @@ See [these examples](https://github.com/jywarren/antfarm/wiki/Scripts)
 
 ````js
 // change color when you bump a wall
-onBump: function () {
+onBump = function () {
 
   this.direction += 90;
   this.color = "blue;
