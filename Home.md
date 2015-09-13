@@ -43,7 +43,7 @@ See [these examples](https://github.com/jywarren/antfarm/wiki/Scripts)
 onBump = function () {
 
   this.direction += 90;
-  this.color = "blue;
+  this.color = "blue";
 
 }
 ````
