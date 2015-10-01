@@ -50,8 +50,8 @@ See [these examples](https://github.com/jywarren/antfarm/wiki/Scripts)
 // change color when you bump a wall
 onBump = function () {
 
-  this.direction += 90;
-  this.color = "blue";
+  ant.direction += 90;
+  ant.color = "blue";
 
 }
 ````
