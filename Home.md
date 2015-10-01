@@ -16,17 +16,23 @@ See [these examples](https://github.com/jywarren/antfarm/wiki/Scripts)
 
 ###Ant
 
-`this.x`, `this.y` - most basic x,y location
+`ant.x`, `ant.y` - most basic x,y location
 
-`this.color` - get or set color using CSS colors, such as `"red"`, `"#ff0066"`, `"#bbc"`, or `"rgba(255,255,255,0.5)"`
+`ant.color` - get or set color using CSS colors, such as `"red"`, `"#ff0066"`, `"#bbc"`, or `"rgba(255,255,255,0.5)"`
 
-`this.width`, `this.height` - dimensions in pixels
+`ant.width`, `ant.height` - dimensions in pixels
 
-`this.direction` - the direction the ant is going, out of 360 degrees. 
+`ant.direction` - the direction the ant is going, out of 360 degrees. 0 is 'up.'
 
-`this.speed` - how far the ant travels, in pixels, each cycle. Be careful, they can escape if speeds are too high!
+`ant.speed` - how far the ant travels, in pixels, each cycle. Be careful, they can escape if speeds are too high!
 
-`this.grow(pixels)` - increase or decrease size (width and height) by given pixels
+`ant.point(target)` - points ant at given target; can be called as: `ant.point(x,y)`, `ant.point([x,y])`, or `ant.point(object)` where `object` is any object with properties `object.x` and `object.y` -- for example, another ant!
+
+`ant.distance(target)` - returns distance from ant to given target; can be called as: `ant.distance(x,y)`, `ant.distance([x,y])`, or `ant.distance(object)` where `object` is any object with properties `object.x` and `object.y` -- for example, another ant!
+
+`ant.red(value)`, `ant.green(value)`, `ant.blue(value)` - get color of ant's x,y position, or if `value` is provided, set the value of that color channel (0-255).
+
+`ant.grow(pixels)` - increase or decrease size (width and height) by given pixels
 
 ###Field
 
