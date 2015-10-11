@@ -8,13 +8,15 @@ Also, please feel free to suggest new properties and commands, and/or submit the
 
 ****
 
-##Example scripts
+##Examples
 
 ###Foraging colony
 
 Queen ant whose children hunt for food, bring it back to her, then go back to where they last saw it.
 
-https://gist.github.com/jywarren/e9d03f93c07f245ce933
+Try it out in the example: https://jywarren.github.io/antfarm/examples/colony.html
+
+Source code: https://gist.github.com/jywarren/e9d03f93c07f245ce933
 
 ###Queen ant
 
