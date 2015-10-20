@@ -18,6 +18,11 @@ Try it out in the example: https://jywarren.github.io/antfarm/examples/colony.ht
 
 Source code: https://gist.github.com/jywarren/e9d03f93c07f245ce933
 
+###Foraging, wall-following colony
+
+Not working yet...
+
+Source code: https://gist.github.com/jywarren/ffc3c6348ab4bb94afc4 
 ###Queen ant
 
 Queen produces other ants: https://gist.github.com/jywarren/130619c76cc6fd56bf1f
