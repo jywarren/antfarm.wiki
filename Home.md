@@ -1,6 +1,6 @@
 Welcome to the **Antfarm wiki**!
 
-Meet the ants at https://jywarren.github.io/antfarm
+Meet the ants at http://ant.farmfarm.org
 
 There are lots of commands you can use to give the ants behaviors. Also please post interesting ones you've come up with in the Examples section below.
 
