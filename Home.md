@@ -10,6 +10,11 @@ Also, please feel free to suggest new properties and commands, and/or submit the
 
 ##Examples
 
+###Learning
+
+Full colony behavior, where ants who are on their way to food can "recruit" others, teaching them where the food is. Ants also don't keep looking for stale food locations. http://ant.farmfarm.org/examples/learning
+
+
 ###Avoidance
 
 Very basic avoidance -- each ant which comes close to another (in the same 50px square) receives a call of its method `ant.onTouch(neighbor)`, if it has one. [In this example](http://ant.farmfarm.org/examples/antisocial), each ant "touching" another changes its direction by 90 degrees.
@@ -18,7 +23,7 @@ Very basic avoidance -- each ant which comes close to another (in the same 50px 
 
 Queen ant whose children hunt for food, bring it back to her, then go back to where they last saw it.
 
-Try it out in the example: https://jywarren.github.io/antfarm/examples/colony.html
+Try it out in the example: http://ant.farmfarm.org/examples/colony
 
 Source code: https://gist.github.com/jywarren/e9d03f93c07f245ce933
 
@@ -42,6 +47,19 @@ Ants die at `ant.age = 300`, and turn grey: https://gist.github.com/jywarren/5b1
 ##Commands & Properties
 
 ###Ant
+
+`ant.onRun()` - a method which is called every frame -- most basic behaviors can be defined inside, like:
+
+````js
+onRun = function() {
+  // do stuff here:
+  ant.direction += 5;
+}
+````
+
+`ant.onTouch(neighbor)` - a method called each time an ant passes close to another. The `neighbor` parameter is a reference to the other ant in the "meeting".
+
+`ant.onBump()` - a method called each time an ant hits a wall (either the edge of the field or a drawn red wall). Default behavior is to turn 90 degrees. 
 
 `ant.x`, `ant.y` - most basic x,y location
 
