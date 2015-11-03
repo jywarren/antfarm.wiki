@@ -10,6 +10,10 @@ Also, please feel free to suggest new properties and commands, and/or submit the
 
 ##Examples
 
+###Avoidance
+
+Very basic avoidance -- each ant which comes close to another (in the same 50px square) receives a call of its method `ant.onTouch(neighbor)`, if it has one. [In this example](http://ant.farmfarm.org/examples/antisocial), each ant "touching" another changes its direction by 90 degrees.
+
 ###Foraging colony
 
 Queen ant whose children hunt for food, bring it back to her, then go back to where they last saw it.
