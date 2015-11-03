@@ -12,7 +12,7 @@ Also, please feel free to suggest new properties and commands, and/or submit the
 
 ###Learning
 
-Full colony behavior, where ants who are on their way to food can "recruit" others, teaching them where the food is. Ants also don't keep looking for stale food locations. http://ant.farmfarm.org/examples/learning
+Full colony behavior, where ants who are on their way to food can "recruit" others, teaching them where the food is. Ants also don't keep looking for stale food locations. http://ant.farmfarm.org/examples/learning ([source code here](https://gist.github.com/jywarren/7ddfff87e329aa78c0de))
 
 
 ###Avoidance
